@@ -40,8 +40,8 @@ de dificultad para cancelar suscripciones en algunos casos.
 
 
 ## Analisis de personas
-- [Personas](../analisisPersonas/indexP.html)
-- [Journey map](../analisisPersonas/indexJ.html)
+- [Personas](./analisisPersonas/indexP.html)
+- [Journey map](./analisisPersonas/indexJ.html)
 
 
 ## Task Matrix
@@ -80,7 +80,7 @@ de dificultad para cancelar suscripciones en algunos casos.
 
 ## Sitemap
 
-![Sitemap](../sitemap/Sitemap.drawio.png)
+![Sitemap](./sitemap/sitemap.drawio.png)
 
 
 ## Labelling
